@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Button</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 50px;
+        }
+        .countdown-btn {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #ff416c, #ff4b2b);
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            border: none;
+            outline: none;
+            transition: background 0.3s ease-in-out;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        .countdown-btn:hover {
+            background: linear-gradient(135deg, #ff4b2b, #ff416c);
+        }
+        #download-section {
+            display: none;
+            margin-top: 20px;
+        }
+        .download-btn {
+            display: block;
+            margin: 10px auto;
+            padding: 10px 15px;
+            background: #28a745;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s ease-in-out;
+        }
+        .download-btn:hover {
+            background: #218838;
+        }
+    </style>
+</head>
+<body>
+    <button id="countdown" class="countdown-btn">6</button>
+    <div id="download-section">
+        <h2>Download DFL 2025 Mod FIFA 16 Apk Obb Data</h2>
+        <a href="https://www.mediafire.com/file/w4gemj9sdq5ywr6/DFL+2025+Mod+-+RisTechy.com.apk/file" class="download-btn">Download DFL 2025 Mod FIFA 16 Apk (35 MB)</a>
+        <a href="https://www.mediafire.com/file/84h9mtjdo0vb6ze/Obb+FIFA+2016+Ultimate+Team+-+RisTechy.com.rar/file" class="download-btn">Download DFL 2025 Mod 16 Obb (1.32 GB)</a>
+        <a href="https://www.mediafire.com/file/w4gemj9sdq5ywr6/DFL+2025+Mod+-+RisTechy.com.apk/file" class="download-btn">Download DFL 2025 Mod 16 Data (3.06 GB)</a>
+    </div>
+
+    <script>
+        let countdown = 6;
+        const button = document.getElementById("countdown");
+        const downloadSection = document.getElementById("download-section");
+
+        const timer = setInterval(() => {
+            countdown--;
+            button.textContent = countdown;
+            if (countdown === 0) {
+                clearInterval(timer);
+                button.style.display = "none";
+                downloadSection.style.display = "block";
+            }
+        }, 1000);
+    </script>
+<script type='text/javascript' src='//smallbruisedfollowing.com/81/51/b5/8151b5c552db373d3eb22960cb9579b3.js'></script>
+</body>
+</html>
